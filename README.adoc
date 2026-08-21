@@ -27,7 +27,7 @@ Read more about link:.github/CONTRIBUTING.md[how you can contribute].
 
 == Resources
 
-- https://sites.google.com/site/svenmanor/[Sven Manor] - a wonderful collection of tutorials, articles and documentation about Sven Co-Op mapping.
+- http://www.svenmanor.com/[Sven Manor] - a wonderful collection of tutorials, articles and documentation about Sven Co-Op mapping.
 - http://scmapdb.com[Sven Co-Op Map Database] - Dedicated site to Sven Co-Op mapping community with a whole bunch of community-made maps, textures and tutorials.
 - http://twhl.info[The Whole Half-Life] - a neat site and community with tutorials, articles and documentation for Half-Life mapping.
 - http://thewavelength.net[The Wavelength] - another community with focus on Half-Life, Half-Life 2 and Quake.
